@@ -1,0 +1,13 @@
+@reference "tailwindcss";
+
+.topbar {
+    @apply bg-[#7a1220] text-center py-2 px-4;
+}
+
+.topbar-text {
+    @apply text-xs sm:text-sm font-medium text-white;
+}
+
+.topbar-link {
+    @apply underline underline-offset-2 hover:text-neutral-200 transition-colors;
+}

@@ -1,0 +1,66 @@
+@reference "tailwindcss";
+
+.navbar {
+    @apply fixed top-0 left-0 right-0 z-50 flex h-20 items-center justify-between px-6 bg-transparent;
+}
+
+.navbar-brand {
+    @apply relative z-50 text-xl font-semibold text-white;
+}
+
+.navbar-right {
+    @apply relative z-50 flex items-center gap-4;
+}
+
+.navbar-username {
+    @apply text-sm text-neutral-300;
+}
+
+.navbar-menu-btn {
+    @apply flex flex-col items-center justify-center gap-1.5 w-9 h-9;
+}
+
+.navbar-menu-line {
+    @apply block w-6 h-0.5 bg-white transition-transform duration-300;
+}
+
+.navbar-menu-line-top {
+    @apply translate-y-[4px] rotate-45;
+}
+
+.navbar-menu-line-bottom {
+    @apply -translate-y-[4px] -rotate-45;
+}
+
+.navbar-overlay {
+    @apply fixed inset-0 z-40 bg-black/30 backdrop-blur-md flex justify-end;
+}
+
+.navbar-panel {
+    @apply w-1/2 h-full bg-transparent flex flex-col justify-between p-10 pl-32;
+}
+
+.navbar-panel-content {
+    @apply relative z-10 w-full h-full flex flex-col justify-between p-10 pl-32;
+}
+
+
+.navbar-panel-links {
+    @apply flex flex-row items-start gap-24 mt-20;
+}
+
+.navbar-panel-link {
+    @apply text-left text-xl font-semibold text-white uppercase tracking-wide hover:text-[#c65a68] transition-colors;
+}
+
+.navbar-panel-col {
+    @apply flex flex-col gap-6;
+}
+
+.navbar-panel-col-left {
+    @apply -ml-20;
+}
+
+.navbar-panel-auth {
+    @apply flex flex-col gap-4 ml-6;
+}

@@ -1,0 +1,9 @@
+@reference "tailwindcss";
+
+.app-layout {
+    @apply min-h-screen bg-neutral-900;
+}
+
+.app-layout-content {
+    @apply pt-20;
+}
